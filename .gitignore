@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# FAISS index
+faiss_index/
+
+# OS files
+.DS_Store
+Thumbs.db
